@@ -9,7 +9,7 @@ Before programming, the user coordinate system (UCS) of the pallet and the TCP o
 #### step 1    
 Calibrate the user coordinate system to the corner of the pallet surface. Pay attention to the X,Y direction chosen for the pallet. 
 
-<div align="center"><img width="600"  src="https://github.com/JakaCobot/Palletizers/blob/main/img/en/托盘坐标示意.png"/></div>
+<div align="center"><img width="600"  src="https://github.com/JakaCobot/Palletizers/blob/main/img/en/标定托盘坐标系.png"/></div>
 
 #### step 2
 
